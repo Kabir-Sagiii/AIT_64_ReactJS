@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <!-- React JS -->
+    <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+
+    <!-- Babel -->
+    <script src="https://unpkg.com/babel-standalone@6/babel.min.js"></script>
+
+    <!-- ReactDOM -->
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+
+    <script type="text/babel">
+      var button = <button> Login </button>;
+      var heading = <h1>Welcome to React JS World, Hello Developers </h1>;
+      var image = (
+        <img
+          src="https://static.vecteezy.com/system/resources/thumbnails/035/309/647/small_2x/ai-generated-a-man-in-a-suit-and-tie-standing-in-front-of-a-table-free-photo.jpg"
+          width="500"
+          height="300"
+        />
+      );
+
+      const root = ReactDOM.createRoot(document.getElementById("root"));
+
+      root.render([button, heading, image]);
+    </script>
+  </body>
+</html>

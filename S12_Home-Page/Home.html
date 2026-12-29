@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="Home.css" />
+
+    <!-- React JS -->
+    <script
+      crossorigin
+      src="https://unpkg.com/react@18/umd/react.development.js"
+    ></script>
+
+    <!-- ReactDOM -->
+    <script
+      crossorigin
+      src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"
+    ></script>
+
+    <!-- Babel -->
+    <script src="https://unpkg.com/babel-standalone@6/babel.min.js"></script>
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script type="text/babel">
+      function Header() {
+        return (
+          <div id="header">
+            <div id="title">
+              <h1>First React Program</h1>
+            </div>
+
+            <div id="menus">
+              <a href="">Home</a>
+              <a href="">Products</a>
+              <a href="">Profile</a>
+              <a href="">Help & Support</a>
+              <button>Logout</button>
+            </div>
+          </div>
+        );
+      }
+
+      function Main() {
+        return (
+          <div id="main">
+            <div id="row1">
+              <div>
+                <img
+                  src="https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6535/6535990_rd.jpg"
+                  width="400"
+                  height="400"
+                  alt=""
+                />
+              </div>
+              <div>
+                <h1>Asus Vivo Book</h1>
+                <p>
+                  Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                  Itaque ullam ad totam accusantium, nesciunt iusto fugiat eos
+                  veniam rem maiores aut harum veritatis, repudiandae est
+                  quaerat qui animi ipsa neque at, sequi dignissimos ducimus
+                  mollitia libero recusandae. Perspiciatis doloribus cumque
+                  similique nostrum ab sapiente dolore animi illo minima, iure,
+                  explicabo facere ipsa modi unde, provident voluptatum aut
+                  illum quibusdam maxime quasi! Harum laboriosam voluptas, odio
+                  placeat qui itaque earum iste at autem, voluptatibus et maxime
+                  laborum eos cupiditate saepe corporis accusantium. Odio, alias
+                  aspernatur. Eaque fugit maiores velit dolores molestias
+                  necessitatibus nisi magni doloremque facere nobis, mollitia
+                  provident modi non.
+                </p>
+
+                <p>
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Quibusdam mollitia sequi labore, placeat quia tenetur quam
+                  repudiandae delectus quod beatae minus aliquam, maxime
+                  provident explicabo consequuntur obcaecati voluptate nemo.
+                  Sapiente rem similique vitae soluta, at molestiae accusamus
+                  numquam, pariatur repudiandae nemo ab excepturi? Aut officia
+                  perferendis corporis necessitatibus laborum, expedita non
+                  numquam vel quaerat aliquid voluptate consectetur iste dolorum
+                  aliquam temporibus quam nam quasi assumenda ad qui! Magnam
+                  atque minus necessitatibus nisi ipsa a laudantium, accusantium
+                  vel autem! Tenetur sed accusamus repellat voluptatum, minima
+                  assumenda iusto reiciendis placeat adipisci id obcaecati a eos
+                  necessitatibus mollitia, voluptate, nobis totam nemo quam
+                  beatae vel dolorem? Perferendis in impedit reiciendis modi, ad
+                  explicabo molestiae cupiditate! Doloribus quis illum ab facere
+                  beatae cumque dignissimos sed, eum tenetur ipsa laborum a quo
+                  iste dicta provident odit eveniet, deserunt hic! Consectetur
+                  atque dolorum corporis reiciendis a.
+                </p>
+              </div>
+            </div>
+
+            <div id="row2">2</div>
+          </div>
+        );
+      }
+
+      function Footer() {
+        return (
+          <div>
+            <h1>Footer</h1>
+          </div>
+        );
+      }
+
+      function App() {
+        return (
+          <div>
+            <Header />
+            <Main />
+            <Footer />
+          </div>
+        );
+      }
+
+      ReactDOM.createRoot(document.getElementById("root")).render(<App />);
+    </script>
+  </body>
+</html>
